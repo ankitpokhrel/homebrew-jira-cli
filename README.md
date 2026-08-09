@@ -1,3 +1,5 @@
+
+
 ## Homebrew JiraCLI
 
 Homebrew tap for [ankitpokhrel/jira-cli](https://github.com/ankitpokhrel/jira-cli)
@@ -5,6 +7,6 @@ Homebrew tap for [ankitpokhrel/jira-cli](https://github.com/ankitpokhrel/jira-cl
 #### How do I install this formula?
 
 ```sh
-brew tap ankitpokhrel/jira-cli
+brew tap ankitpokhrel/homebrew-jira-cli
 brew install jira-cli
 ```
