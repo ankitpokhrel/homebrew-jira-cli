@@ -4,7 +4,7 @@
 class JiraCli < Formula
   desc "Feature-rich interactive Jira command-line"
   homepage "https://github.com/ankitpokhrel/jira-cli"
-  version "1.7.0"
+  version "1.8.0"
   license "MIT"
 
   head do
@@ -14,31 +14,31 @@ class JiraCli < Formula
 
   on_macos do
     if Hardware::CPU.intel?
-      url "https://github.com/ankitpokhrel/jira-cli/releases/download/v1.7.0/jira_1.7.0_macOS_x86_64.tar.gz"
-      sha256 "c2cb2f6b440522ec73439ec9a10f4a194b78e4c409341d18da3f91dfef59d090"
+      url "https://github.com/ankitpokhrel/jira-cli/releases/download/v1.8.0/jira_1.8.0_macOS_x86_64.tar.gz"
+      sha256 "0c4b70211b2129fa3733c82160650c62786a52166adc032b917b5d54b8374ded"
     end
     if Hardware::CPU.arm?
-      url "https://github.com/ankitpokhrel/jira-cli/releases/download/v1.7.0/jira_1.7.0_macOS_arm64.tar.gz"
-      sha256 "f9c75d1b242a4cbd78fc49c00c9854c3856f1bd421bdf196c567b3bb71ccf527"
+      url "https://github.com/ankitpokhrel/jira-cli/releases/download/v1.8.0/jira_1.8.0_macOS_arm64.tar.gz"
+      sha256 "248aa02c79ccb5ac858af6c8b6ecc4785b29e18fa165d9c62947e35ada3920e0"
     end
   end
 
   on_linux do
     if Hardware::CPU.arm? && !Hardware::CPU.is_64_bit?
-      url "https://github.com/ankitpokhrel/jira-cli/releases/download/v1.7.0/jira_1.7.0_linux_armv6.tar.gz"
-      sha256 "05e17dbf67e74f9919ac27c9f8d185fc916a1b9c01767edf01588f478f3eaf38"
+      url "https://github.com/ankitpokhrel/jira-cli/releases/download/v1.8.0/jira_1.8.0_linux_armv6.tar.gz"
+      sha256 "aa8fbc2b0e4b3372d306c52b1ce8184b74ca92256d19511fcf499c1ecc274468"
     end
     if Hardware::CPU.arm? && Hardware::CPU.is_64_bit?
-      url "https://github.com/ankitpokhrel/jira-cli/releases/download/v1.7.0/jira_1.7.0_linux_arm64.tar.gz"
-      sha256 "80aa3cc02790892b29e1580a8e49eb49a6550815b362c5ef8c05aea1dee73a95"
+      url "https://github.com/ankitpokhrel/jira-cli/releases/download/v1.8.0/jira_1.8.0_linux_arm64.tar.gz"
+      sha256 "11e6a45a046c4c512848ac15b30342881af9ec380db2dd3a50b2d13a505d8927"
     end
     if Hardware::CPU.intel? && !Hardware::CPU.is_64_bit?
-      url "https://github.com/ankitpokhrel/jira-cli/releases/download/v1.7.0/jira_1.7.0_linux_i386.tar.gz"
-      sha256 "e0136f58465a13ca059e87b58d0e97eedb26080c271b743d55ba6aadf43a793f"
+      url "https://github.com/ankitpokhrel/jira-cli/releases/download/v1.8.0/jira_1.8.0_linux_i386.tar.gz"
+      sha256 "ee116e8aa03e4ea3a808d9b98e29e102c842ad361e05debfaee25e407843049a"
     end
     if Hardware::CPU.intel? && Hardware::CPU.is_64_bit?
-      url "https://github.com/ankitpokhrel/jira-cli/releases/download/v1.7.0/jira_1.7.0_linux_x86_64.tar.gz"
-      sha256 "b5e0ba4804f3f11f92c483d9a6ea9ebccec1c735cd2e12b0440cab9d7afd626a"
+      url "https://github.com/ankitpokhrel/jira-cli/releases/download/v1.8.0/jira_1.8.0_linux_x86_64.tar.gz"
+      sha256 "8de0106ad3c551316d17e07355170560e2dd467504021d0c98cc71e70c7cea27"
     end
   end
 
