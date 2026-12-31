@@ -4,7 +4,6 @@
 class JiraCli < Formula
   desc "Feature-rich interactive Jira command-line"
   homepage "https://github.com/ankitpokhrel/jira-cli"
-  version "1.8.0"
   license "MIT"
 
   head do
@@ -49,7 +48,7 @@ class JiraCli < Formula
     else
       bin.install File.exist?("bin/jira") ? "bin/jira" : "jira"
     end
-    generate_completions_from_executable(bin/"jira", "completion", shells: [:bash, :zsh, :fish])
+    generate_completions_from_executable(bin/"jira", "completion")
   end
 
   test do
